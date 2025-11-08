@@ -1,0 +1,42 @@
+export const usageReport = [
+    {
+        user: 'Olivia Chen',
+        printer: 'OfficeJet Pro 9015e',
+        pages: 12,
+        copies: 1,
+        jobType: 'Color',
+        dateTime: '2023-10-27 02:30 PM',
+    },
+    {
+        user: 'Benjamin Carter',
+        printer: 'LaserJet M479fdw',
+        pages: 5,
+        copies: 2,
+        jobType: 'B&W',
+        dateTime: '2023-10-27 02:15 PM',
+    },
+    {
+        user: 'Sophia Rodriguez',
+        printer: 'EcoTank ET-2720',
+        pages: 1,
+        copies: 1,
+        jobType: 'Scan',
+        dateTime: '2023-10-27 01:55 PM',
+    },
+    {
+        user: 'Liam Goldberg',
+        printer: 'Brother HL-L2395DW',
+        pages: 28,
+        copies: 1,
+        jobType: 'B&W',
+        dateTime: '2023-10-27 01:40 PM',
+    },
+    {
+        user: 'Ava Nguyen',
+        printer: 'OfficeJet Pro 9015e',
+        pages: 3,
+        copies: 5,
+        jobType: 'Copy',
+        dateTime: '2023-10-27 01:21 PM',
+    },
+];
